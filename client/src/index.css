@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface text-zinc-200 antialiased;
+  }
+  ::selection {
+    @apply bg-accent/30 text-white;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-zinc-900 hover:bg-accent-dim;
+  }
+  .btn-ghost {
+    @apply btn border border-surface-border text-zinc-300 hover:bg-surface-card2 hover:text-white;
+  }
+  .btn-danger {
+    @apply btn border border-red-900/60 text-red-400 hover:bg-red-950/40;
+  }
+  .card {
+    @apply rounded-2xl border border-surface-border bg-surface-card p-4;
+  }
+  .input {
+    @apply w-full rounded-xl border border-surface-border bg-surface px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-accent/60 focus:ring-2 focus:ring-accent/20;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-zinc-400;
+  }
+  .nav-link {
+    @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-zinc-400 transition-colors hover:bg-surface-card2 hover:text-white;
+  }
+  .nav-link-active {
+    @apply bg-accent/10 text-accent hover:bg-accent/10 hover:text-accent;
+  }
+}
