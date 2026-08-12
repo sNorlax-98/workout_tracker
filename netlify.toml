@@ -4,7 +4,7 @@
 
 [[redirects]]
   from = "/api/*"
-  to = "https://workout-tracker-api.onrender.com/api/:splat"
+  to = "https://workouttracker-production-c978.up.railway.app/api/:splat"
   status = 200
   force = true
 
